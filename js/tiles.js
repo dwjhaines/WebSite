@@ -4,7 +4,7 @@ app.controller('tileController', function() {
         {
             link:'milan-2026.html',
             image:'images/europa2026/milan-2026-tile.jpg',
-            title:'AC Milan v Sunderland',
+            title:'Europa League Pt 2',
             category: ['football']
         },
         {
@@ -22,7 +22,7 @@ app.controller('tileController', function() {
         {
             link:'europa-2026.html',
             image:'images/europa2026/europa-2026-tile.jpg',
-            title:'Sunderland in Europe',
+            title:'Europa League Pt 1',
             category: ['travel', 'football']
         },
         {
