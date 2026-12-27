@@ -32,39 +32,9 @@ app.controller('tileController', function() {
             category: ['photos']
         },
 				{
-            link:'part1.html',
-            image:'images/part1-tile.jpg',
-            title:'1. Malaysia and Thailand',
-            category: ['diary']
-        },
-        {
-            link:'part2.html',
-            image:'images/part2-tile.jpg',
-            title:'2. The Similans',
-            category: ['diary']
-        },
-        {
-            link:'part3.html',
-            image:'images/part3-tile.jpg',
-            title:'3. Thailand and Laos',
-            category: ['diary']
-        },
-        {
-            link:'part4.html',
-            image:'images/part4-tile.jpg',
-            title:'4. Northern Thailand',
-            category: ['diary']
-        },
-        {
-            link:'part5.html',
-            image:'images/part5-tile.jpg',
-            title:'5. Phuket',
-            category: ['diary']
-        },
-        {
-            link:'part6.html',
-            image:'images/part6-tile.jpg',
-            title:'6. The Journey Home',
+            link:'week1.html',
+            image:'images/week1-tile.jpg',
+            title:'Week 1',
             category: ['diary']
         }
     ]
