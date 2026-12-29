@@ -32,9 +32,9 @@ app.controller('tileController', function() {
             category: ['photos']
         },
 				{
-            link:'week1.html',
-            image:'images/week1-tile.jpg',
-            title:'Week 1',
+            link:'part1.html',
+            image:'images/part1-tile.jpg',
+            title:'1. New Year in Thailand',
             category: ['diary']
         }
     ]
