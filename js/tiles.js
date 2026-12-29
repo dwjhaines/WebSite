@@ -2,6 +2,18 @@ var app = angular.module('tripApp',[]);
 app.controller('tileController', function() {
     var trips=[ 
         {
+            link:'pubs/2027_pubs.html',
+            image:'pubs/images/2027-pubs-tile.jpg',
+            title:'Pub List 2027',
+            category: ['beer']
+        },
+        {
+            link:'seasia_2027/seasia-2027.html',
+            image:'seasia_2027/images/seasia-2027-tile.jpg',
+            title:'S.E. Asia 2027',
+            category: ['travel']
+        },
+        {
             link:'milan-2026.html',
             image:'images/europa2026/milan-2026-tile.jpg',
             title:'Europa League Pt 2',
