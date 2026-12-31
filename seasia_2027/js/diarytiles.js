@@ -34,7 +34,7 @@ app.controller('tileController', function() {
 				{
             link:'part1.html',
             image:'images/part1-tile.jpg',
-            title:'1. New Year in Thailand',
+            title:'1. New Year at the Beach',
             category: ['diary']
         }
     ]
